@@ -1,41 +1,28 @@
 # Krishnakumar Vijayasankar
 
-Full-Stack & AI Engineer | Ex-Ford | Building real products with PyTorch, Spring Boot & Cloud
+Software engineer focused on AI systems, backend infrastructure and applied machine learning. Previously at Ford Motor Company; currently pursuing a master's in Applied AI at Northeastern University.
 
-### 🚀 Featured Projects
+## Selected engineering projects
 
-**Pose Director** – AI-Powered iOS App (Leaded Development)
-- Try it out: [https://apps.apple.com/us/app/pose-director/id6737916480]
-- Real-time pose estimation app with on-device inference and cloud backend
-- Built end-to-end: model optimization, iOS frontend, API integration, and App Store deployment
-- Tech: PyTorch, Core ML / TensorFlow Lite, Swift, Cloud architecture
+| Project | Technical focus |
+| --- | --- |
+| [TensorOS](https://github.com/krishkdev/Tensor-OS) | Bootable Linux inference appliance, hardware-aware compute selection, service recovery and filesystem optimization |
+| [NeuroNav](https://github.com/krishkdev/Project_NeuroNav) | Multichannel neural signal processing, hotspot localization and statistical tracking; research prototype |
+| [ARWA](https://github.com/krishkdev/ARWA) | PDF retrieval, agent workflow, streaming responses and citation verification |
+| [Calorie Tracker](https://github.com/krishkdev/Calorie-tracker) | Offline-capable PWA, local persistence, multimodal provider integration and CI/CD |
+| [Blackout](https://github.com/krishkdev/blackout-building-game) | Python game server, Arduino controls, Raspberry Pi deployment and remote facade rendering |
+| [RecruitIQ](https://github.com/krishkdev/RecruitIQ-chatbot) | Semantic candidate search and structured job-requirement analysis |
 
-**DreaMS Chemistry Embeddings** – Food Metabolomics Research
-- Fine-tuned DreaMS self-supervised transformer on NDM & MassSpecGym datasets
-- Generated 1024-dimensional chemistry-specific embeddings + cosine-similarity pipeline
-- Improved spectral annotation accuracy for unknown metabolites in food matrices
-- Tech: PyTorch, Transformers, FAISS, Mass Spectrometry data
+## Selected technical result
 
-**AI Neuroscience Project** – MIT Hackathons
-- Developed PyTorch deep learning pipeline for micro-ECoG and EEG signal processing
-- Applied digital signal processing techniques on neural data
-- Tech: PyTorch, DSP, EEG/ECoG analysis
+TensorOS reduced mean kernel-to-init startup time from 4.87 s to 1.90 s and increased available RAM by 953 MB in controlled CPU-only QEMU tests. See the [benchmark methodology](https://github.com/krishkdev/Tensor-OS/blob/main/docs/benchmarks/2026-11-15-v0.3-squashfs-vs-v0.2-initramfs.md) for conditions and limitations.
 
-**3D Psychological Horror Game** – Global Game Jam 2026 (Boston)
-- Built and published a complete 3D psychological horror game in 48 hours
-- Handled gameplay mechanics, 3D assets, and deployment
-- Tech: Godot Engine
-- Play here: [[Itch.io Link](https://cludosian.itch.io/monstr)]
+## Research and interests
 
----
+Scientific machine learning, molecular representation learning, neural signal processing, reliable agent workflows and local inference infrastructure.
 
-### Tech Stack
-**Languages**: Python, Java, JavaScript, SQL, C++  
-**ML/DL**: PyTorch, Hugging Face, Transformers, Computer Vision, Signal Processing  
-**Backend**: Spring Boot, FastAPI, REST APIs, Docker, Google Cloud Run  
-**Frontend**: Angular, Swift  
-**Data**: Pandas, NumPy, FAISS, MySQL, MongoDB  
+## Tools
 
-Currently pursuing M.S. in Applied Artificial Intelligence at Northeastern University (GPA 3.8).
+Python · Java · TypeScript · PyTorch · FastAPI · Spring Boot · Linux · Docker · GCP · AWS · PostgreSQL · FAISS
 
-Open to full-time roles in AI Engineering, Full-Stack Development, and ML infrastructure.
+[LinkedIn](https://www.linkedin.com/in/krishkv) · Open to full-time software engineering, applied AI and ML engineering roles.
